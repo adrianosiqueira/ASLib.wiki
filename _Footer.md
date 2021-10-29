@@ -1,5 +1,5 @@
 **Find me**
 
-[![Facebook](https://github.com/AdrianoSiqueira/HashTools/raw/master/.github/icons/icon-facebook-32.png)](https://www.facebook.com/adriano.siqueira.1023611 "Facebook")
-[![Linked In](https://github.com/AdrianoSiqueira/HashTools/raw/master/.github/icons/icon-linkedin-32.png)](https://linkedin.com/in/asadrianosiqueira "Linked In")
-[![Github](https://github.com/AdrianoSiqueira/HashTools/raw/master/.github/icons/icon-github-32.png)](https://github.com/AdrianoSiqueira "Github")
+[![](https://github.com/AdrianoSiqueira/Icons_Set/blob/main/32px/facebook.png)](https://www.facebook.com/adriano.siqueira.1023611 "Facebook")
+[![](https://github.com/AdrianoSiqueira/Icons_Set/blob/main/32px/linkedin.png)](https://linkedin.com/in/asadrianosiqueira "Linked In")
+[![](https://github.com/AdrianoSiqueira/Icons_Set/blob/main/32px/github.png)](https://github.com/AdrianoSiqueira "Github")
