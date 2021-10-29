@@ -3,6 +3,8 @@
 
 [Home](https://github.com/AdrianoSiqueira/ASLib/wiki)
 
+---
+
 ![Changelog](https://github.com/AdrianoSiqueira/Icons_Set/blob/main/32px/update.png)
 **Changelogs**
 
